@@ -876,7 +876,7 @@ __metadata:
     nanoid: "npm:^5.0.7"
     nest-commander: "npm:^3.12.5"
     nestjs-throttler-storage-redis: "npm:^0.5.0"
-    nodemailer: "npm:^6.9.13"
+    nodemailer: "npm:^9.0.1"
     nodemon: "npm:^3.1.0"
     on-headers: "npm:^1.0.2"
     openai: "npm:^4.33.0"
@@ -28336,10 +28336,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"nodemailer@npm:^6.9.13":
-  version: 6.9.15
-  resolution: "nodemailer@npm:6.9.15"
-  checksum: 10/16079406fe603f6e4debb8ac34bdb919688ad169ddf61e7b10e56abef85b537762eb3a19a15ce32bb9446d68e2f93a1ba4e24836ba86c7363fc42145aa36a291
+"nodemailer@npm:^9.0.1":
+  version: 9.0.1
+  resolution: "nodemailer@npm:9.0.1"
+  checksum: 10/cc7782962def1575102039270ff3356535c614e6db420dda85dffe672e77e66b410198c284a508b3bc8193b9c34c8e7b4cf8c697e0de2cc978c5e02f9c708fed
   languageName: node
   linkType: hard
 
