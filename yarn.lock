@@ -228,7 +228,7 @@ __metadata:
     "@napi-rs/clipboard": "npm:^1.1.2"
     "@napi-rs/simple-git": "npm:^0.1.18"
     chalk: "npm:^5.3.0"
-    undici: "npm:^6.12.0"
+    undici: "npm:^6.28.0"
   languageName: unknown
   linkType: soft
 
@@ -598,7 +598,7 @@ __metadata:
     semver: "npm:^7.6.0"
     tree-kill: "npm:^1.2.2"
     ts-node: "npm:^10.9.2"
-    undici: "npm:^6.12.0"
+    undici: "npm:^6.28.0"
     uuid: "npm:^10.0.0"
     vitest: "npm:2.0.5"
     which: "npm:^4.0.0"
@@ -658,7 +658,7 @@ __metadata:
     react-i18next: "npm:^15.0.0"
     ts-node: "npm:^10.9.2"
     typescript: "npm:^5.4.5"
-    undici: "npm:^6.12.0"
+    undici: "npm:^6.28.0"
     vitest: "npm:2.0.5"
   languageName: unknown
   linkType: soft
@@ -34973,10 +34973,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"undici@npm:^6.12.0":
-  version: 6.19.8
-  resolution: "undici@npm:6.19.8"
-  checksum: 10/19ae4ba38b029a664d99fd330935ef59136cf99edb04ed821042f27b5a9e84777265fb744c8a7abc83f2059afb019446c69a4ebef07bbc0ed6b2de8d67ef4090
+"undici@npm:^6.28.0":
+  version: 6.28.0
+  resolution: "undici@npm:6.28.0"
+  checksum: 10/672a7a53bd1f6c80edb73b357ab36e98ef9e474024c442aab2b8ea2bc32f1103cab05525c78661ae724f3e1340e23d03efb9730fba28e76218ab0ec52e15d75a
   languageName: node
   linkType: hard
 
